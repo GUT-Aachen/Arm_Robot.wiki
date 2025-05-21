@@ -4,7 +4,7 @@ Welcome to the **Arm_Robot** Wiki! This educational robotic arm is designed to t
 
 ## 📘 Table of Contents
 - [Overview](#-overview)
-- [Installation](#-installation)
+- [Installation](#%EF%B8%8F-installation)
 - [Usage](#-usage)
 - [Notes & Tips](#-notes-and-tips)
 - [Contributing](#-contributing)
