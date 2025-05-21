@@ -52,6 +52,7 @@ This script will configure the servo controller and prepare your system for runn
 ### 1. Launch the Simulated Arm Interface with MoveIt
 ```bash
 roslaunch arm_robot_moveit full_arm_robot_sim.launch
+```
 
 ### 2. Launch the Real Arm Interface with MoveIt
 ```bash
