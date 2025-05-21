@@ -45,7 +45,9 @@ Ensure your Raspberry Pi is connected, and then run:
 python3 setup.py
 ```
 This script will configure the servo controller and prepare your system for running the robot.
+
 ---
+
 ## 🚀 Usage
 
 ### 1. Launch the Real Arm Interface with MoveIt
@@ -60,9 +62,10 @@ In another terminal (with the same ROS environment sourced):
 rosrun arm_robot_moveit sync_plan.py
 ```
 This script sends planned joint movements to the physical robot based on your MoveIt planning interface.
+After this you can run ROS Nodes forward or backward kinematics based MoveIt Planning Interface.
 
-After this you can run ROS Nodes forward or backward kinematics based Moveit Planning Interface.
 ---
+
 ## 📝 Notes & Tips
 
 - Set the robot base height to **40mm** for correct pose planning.
