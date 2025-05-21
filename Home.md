@@ -37,3 +37,10 @@ The Arm_Robot project provides a hands-on, practical approach to learning ROS by
 ```bash
 git clone https://github.com/GUT-Aachen/Arm_Robot.git
 cd Arm_Robot
+```
+
+
+## 📝 Notes & Tips
+...
+## 🤝 Contributing
+...
