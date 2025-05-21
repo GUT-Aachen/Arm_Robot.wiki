@@ -49,14 +49,17 @@ This script will configure the servo controller and prepare your system for runn
 ---
 
 ## 🚀 Usage
+### 1. Launch the Simulated Arm Interface with MoveIt
+```bash
+roslaunch arm_robot_moveit full_arm_robot_sim.launch
 
-### 1. Launch the Real Arm Interface with MoveIt
+### 2. Launch the Real Arm Interface with MoveIt
 ```bash
 roslaunch arm_robot_moveit real_arm_robot.launch
 ```
 Wait a few seconds for RViz to launch with the robot model loaded.
 
-### 2. Run the Synchronization Script
+### 3. Run the Synchronization Script
 In another terminal (with the same ROS environment sourced):
 ```bash
 rosrun arm_robot_moveit sync_plan.py
