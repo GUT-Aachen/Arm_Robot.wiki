@@ -3,8 +3,8 @@
 Welcome to the **Arm_Robot** Wiki! This educational robotic arm is designed to teach ROS (Robot Operating System) concepts. It interfaces with a Raspberry Pi via the PCA9685 servo HAT to control a physical robotic arm.
 
 ## 📘 Table of Contents
-- [Overview](#overview)
-- [Installation](#installation)
+- [Overview](#-overview)
+- [Installation](#-installation)
 - [Usage](#-usage)
 - [Notes & Tips](#-notes-and-tips)
 - [Contributing](#-contributing)
