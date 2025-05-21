@@ -5,10 +5,10 @@ Welcome to the **Arm_Robot** Wiki! This educational robotic arm is designed to t
 ## 📘 Table of Contents
 - [Overview](#overview)
 - [Installation](#installation)
-- [Usage](#usage)
-- [Notes & Tips](#notes-and-tips)
-- [Contributing](#contributing)
-- [License](#license)
+- [Usage](#-usage)
+- [Notes & Tips](#-notes-and-tips)
+- [Contributing](#-contributing)
+- [License](#-license)
 
 ---
 
