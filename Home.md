@@ -76,6 +76,7 @@ After this you can run ROS Nodes forward or backward kinematics based MoveIt Pla
 - Avoid using the **IkFast plugin** for planning as it is not supported.
 - Ensure your servo power supply is stable, typically between **5-6V**.
 - If running into errors, check the **connection** between the Raspberry Pi and the servo HAT.
+- Wiring flow goes from base motor to gripper motor -> base motor wire goes in the 0th pin of the servo Hat and the final gripper motor wire goes in the 4th pin. Please keep in mind the wiring pattern and the gnd, v++, and pwm pins.
 ---
 ## 🤝 Contributing
 
